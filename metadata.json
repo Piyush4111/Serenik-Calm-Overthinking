@@ -1,0 +1,6 @@
+{
+  "name": "Serenik: Calm Overthinking",
+  "description": "CBT Journal, Mood & Self-Tests. A calm, private mental wellness and self-reflection app with mood tracking, self-tests, CBT-guided courses, and AI journaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
