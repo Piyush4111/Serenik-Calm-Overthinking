@@ -3,7 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { Purchases } from '@revenuecat/purchases-capacitor';
 import {
   BarChart3,
   BookOpen,
@@ -56,6 +58,19 @@ export default function App() {
   const [termsOpen, setTermsOpen] = useState(false);
   const [createLessonOpen, setCreateLessonOpen] = useState(false);
   const [paywallOpen, setPaywallOpen] = useState(false);
+  useEffect(() => {
+    const initRevenueCat = async () => {
+      if (!Capacitor.isNativePlatform()) return;
+
+      await Purchases.configure({
+        apiKey: 'appl_OHzLgWydKLGeuPghtuHdJEJYfWY',
+      });
+    };
+
+    initRevenueCat().catch((err) => {
+      console.error('RevenueCat init failed:', err);
+    });
+  }, []);
 
   const openCrisisModal = (highlight = false) => {
     setCrisisHighlighted(highlight);
