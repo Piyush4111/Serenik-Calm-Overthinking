@@ -269,21 +269,23 @@ export function PaywallModal({
               Restore Purchases
             </button>
             <span aria-hidden="true" className="text-xs text-[#C7D0D6] dark:text-[#3D4B54]">·</span>
-            <button
-              type="button"
-              onClick={onOpenTerms}
-              className="min-h-[44px] px-1 text-xs font-medium text-[#52606B] dark:text-[#A3B1BA] hover:text-[#172026] dark:hover:text-[#ECF1F3] transition-colors cursor-pointer whitespace-nowrap"
-            >
-              Terms of Use
-            </button>
+            <a
+           href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+           target="_blank"
+           rel="noopener noreferrer"
+           className="inline-flex items-center min-h-[44px] px-1 text-xs font-medium text-[#52606B] dark:text-[#A3B1BA] hover:text-[#172026] dark:hover:text-[#ECF1F3] transition-colors cursor-pointer whitespace-nowrap"
+         >
+           Terms of Use
+         </a>
             <span aria-hidden="true" className="text-xs text-[#C7D0D6] dark:text-[#3D4B54]">·</span>
-            <button
-              type="button"
-              onClick={onOpenPrivacy}
-              className="min-h-[44px] px-1 text-xs font-medium text-[#52606B] dark:text-[#A3B1BA] hover:text-[#172026] dark:hover:text-[#ECF1F3] transition-colors cursor-pointer whitespace-nowrap"
+            <a
+              href="https://piyush4111.github.io/serenik-privacy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center min-h-[44px] px-1 text-xs font-medium text-[#52606B] dark:text-[#A3B1BA] hover:text-[#172026] dark:hover:text-[#ECF1F3] transition-colors cursor-pointer whitespace-nowrap"
             >
               Privacy Policy
-            </button>
+            </a>
           </footer>
         </div>
       </div>

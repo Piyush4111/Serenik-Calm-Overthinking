@@ -245,17 +245,18 @@ export function SettingsModal({
                 </span>
                 <ChevronRight className="w-4 h-4 text-[#687782]" />
               </button>
-              <button
-                type="button"
-                onClick={onOpenPrivacy}
-                className="w-full min-h-[54px] px-4 flex items-center justify-between gap-3 text-left hover:bg-[#F7F8FA] dark:hover:bg-[#1D272D] rounded-b-2xl transition-colors cursor-pointer"
-              >
-                <span className="flex items-center gap-3 text-sm font-medium text-[#172026] dark:text-[#ECF1F3]">
-                  <Lock className="w-4 h-4 text-[#2F6F6D] dark:text-[#5AA6A3]" />
-                  Privacy Policy
-                </span>
-                <ChevronRight className="w-4 h-4 text-[#687782]" />
-              </button>
+             <a
+             href="https://piyush4111.github.io/serenik-privacy/"
+             target="_blank"
+             rel="noopener noreferrer"
+             className="w-full min-h-[54px] px-4 flex items-center justify-between gap-3 text-left hover:bg-[#F7F8FA] dark:hover:bg-[#1D272D] rounded-b-2xl transition-colors cursor-pointer"
+           >
+             <span className="flex items-center gap-3 text-sm font-medium text-[#172026] dark:text-[#ECF1F3]">
+               <Lock className="w-4 h-4 text-[#2F6F6D] dark:text-[#5AA6A3]" />
+               Privacy Policy
+             </span>
+             <ChevronRight className="w-4 h-4 text-[#687782]" />
+           </a>
             </div>
           </section>
 
